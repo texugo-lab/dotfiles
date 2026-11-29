@@ -1,1 +1,1 @@
-export HEADER_COMMAND="neofetch"
+export HEADER_COMMAND="fetchit"

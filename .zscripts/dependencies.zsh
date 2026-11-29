@@ -1,5 +1,15 @@
-command which fzf >/dev/null 2>&1 && {} || { echo "FZF NOT INSTALLED, INSTALLING"; git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf; ~/.fzf/install; }
-command which bat >/dev/null 2>&1 && {} || { echo "BAT NOT INSTALLED, INSTALLING"; wget https://github.com/sharkdp/bat/releases/download/v0.26.1/bat_0.26.1_amd64.deb -q; sudo dpkg -i bat_0.26.1_amd64.deb; rm -rf bat_0.26.1_amd64.deb; }
-command which zoxide >/dev/null 2>&1 && {} || { echo "ZOXIDE NOT INSTALLED, INSTALLING"; sudo apt install zoxide; }
-command which starship >/dev/null 2>&1 && {} || { echo "STARSHIP NOT INSTALLED, INSTALLING"; curl -sS https://starship.rs/install.sh | sh; }
-command which neofetch >/dev/null 2>&1 && {} || { echo "NEOFETCH NOT INSTALLED, INSTALLING"; sudo apt install neofetch; }
+command -v pkgit >/dev/null    || git clone -q https://git.symlinx.net/pkgit '~/pkgit'; #
+command -v pkgit >/dev/null    || cd ~/pkgit; #
+command -v pkgit >/dev/null    || make; #
+command -v pkgit >/dev/null    || cd -; #
+command -v pkgit >/dev/null    || sleep 3; #
+command -v pkgit >/dev/null    || mv "$HOME/pkgit/pkgit" "$HOME/pkgitB"; #
+command -v pkgit >/dev/null    || rm -rf "$HOME/pkgit"; #
+command -v pkgit >/dev/null    || sudo mv "$HOME/pkgitB" "/usr/local/bin/pkgit"; #
+command -v starship >/dev/null || cargo install starship --locked; #
+command -v bat >/dev/null      || cargo install bat --locked; #
+command -v tldr >/dev/null     || cargo install tlrc --locked; #
+command -v tv >/dev/null       || cargo install television --locked; #
+command -v zoxide >/dev/null   || cargo install zoxide --locked; #
+command -v fzf >/dev/null      || git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf; #
+command -v fzf >/dev/null      || ~/.fzf/install; #

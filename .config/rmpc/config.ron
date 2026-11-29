@@ -4,7 +4,7 @@
 (
     theme: Some("~/.config/rmpc/catppuccin-macchiato.ron"),
     cache_dir: Some("~/.cache/rmpc"),
-    on_song_change: ["~/.config/rmpc/script.sh"],
+    on_song_change: ["~/.config/rmpc/notification.sh"],
     lyrics_dir: Some("~/Music"),
     enable_lyrics_hot_reload: true,
     password: None,

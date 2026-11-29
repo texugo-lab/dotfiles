@@ -1,20 +1,21 @@
 format = """
-$directory$git_branch$git_status$fill $c$lua$python$rust $cmd_duration
-$character
+
+${env_var.mode}$directory$git_branch$git_status$fill $c$lua$python$rust $cmd_duration
+${env_var.format}$character
 """
 
 scan_timeout = 10
-add_newline = true
+add_newline = false
 
 palette = 'theme'
 
 [character]
-success_symbol = "[❯](bold green)"
+success_symbol = "[❯](bold prev_bg)"
 error_symbol = "[❯](bold red)"
-vimcmd_symbol = "[❯](bold black)"
-vimcmd_replace_one_symbol = "[❯](bold black)"
-vimcmd_replace_symbol = "[❯](bold black)"
-vimcmd_visual_symbol = "[❯](bold black)"
+vimcmd_symbol = "[❯](bold prev_bg)"
+vimcmd_replace_one_symbol = "[❯](bold prev_bg)"
+vimcmd_replace_symbol = "[❯](bold prev_bg)"
+vimcmd_visual_symbol = "[❯](bold prev_bg)"
 
 [directory]
 truncation_length = 1000
@@ -81,11 +82,25 @@ style = "bold yellow"
 symbol = "󰌠 "
 disabled = false
 
+[env_var.format]
+variable="VI_FORMAT"
+format = "$env_value"
+
+[env_var.mode]
+variable="VI_MODE"
+format = "[$env_value ]($style)"
+style = "bold"
+
 [palettes.theme]
-blue = "#8aadf4"
-red = "#ed8796"
-green = "#a6da95"
-gray = "#5b6078"
-black = "#363a4f"
 yellow = "#eed49f"
+green = "#a6da95"
+black = "#363a4f"
+red = "#ed8796"
 pink = "#c6a0f6"
+gray = "#5b6078"
+blue = "#8aadf4"
+
+[profiles]
+transient="""${env_var.format}$character"""
+
+rtransient="""$c$lua$python$rust $cmd_duration"""

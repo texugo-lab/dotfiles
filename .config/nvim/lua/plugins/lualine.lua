@@ -40,6 +40,7 @@ M.default = {
 	},
 
 	colors = {
+		transparent = true,
 		n = M.getColorByName('Function', false),
 		t = M.getColorByName('Function', false),
 		i = M.getColorByName('String', false),
@@ -108,15 +109,15 @@ function M.setup(opts)
 		}
 		return modes[vim.fn.mode()]
 	end
-	local function color(name, bg, bold, color, transparent)
+	local function color(name, bg, bold, Color, transparent)
 		if (transparent == 1) then
 			vim.api.nvim_set_hl(0, name, {
-				bg = options.colors.bg,
+				bg = options.colors.transparent == true and "none" or options.colors.bg,
 				fg = options.colors.bg,
 			})
 			return "%#" .. name .. "#"
 		end
-		if (color == 0) then
+		if (Color == 0) then
 			if (bg == 1) then
 				vim.api.nvim_set_hl(0, name, {
 					bg = options.colors.dim,
@@ -127,7 +128,7 @@ function M.setup(opts)
 			end
 			vim.api.nvim_set_hl(0, name, {
 				fg = options.colors.dim,
-				bg = options.colors.bg,
+				bg = options.colors.transparent == true and "none" or options.colors.bg,
 				bold = bold,
 			})
 			return "%#" .. name .. "#"
@@ -142,7 +143,7 @@ function M.setup(opts)
 		end
 		vim.api.nvim_set_hl(0, name, {
 			fg = options.colors[vim.fn.mode()] or options.colors.default,
-			bg = options.colors.bg,
+			bg = options.colors.transparent == true and "none" or options.colors.bg,
 			bold = bold,
 		})
 		return "%#" .. name .. "#"
@@ -193,6 +194,7 @@ function M.setup(opts)
 	end
 
 	if options.statusline.enabled == true then
+		vim.cmd('hi StatusLine guibg=none')
 		local s = ""
 
 		local status = {

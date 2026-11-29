@@ -56,7 +56,7 @@ ZSH_HIGHLIGHT_STYLES[assign]='fg=#cdd6f4'
 ZSH_HIGHLIGHT_STYLES[named-fd]='fg=#cdd6f4'
 ZSH_HIGHLIGHT_STYLES[numeric-fd]='fg=#cdd6f4'
 ## No category relevant in spec
-ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#eba0ac'
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#eba0ac,bold'
 ZSH_HIGHLIGHT_STYLES[path]='fg=#cdd6f4,underline'
 ZSH_HIGHLIGHT_STYLES[path_pathseparator]='fg=#f38ba8,underline'
 ZSH_HIGHLIGHT_STYLES[path_prefix]='fg=#cdd6f4,underline'

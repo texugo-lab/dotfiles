@@ -1,12 +1,12 @@
 #!/bin/bash
 
-session="_popup_$(tmux display -p '#S')"
+session="_popup_"
 
 if ! tmux has -t "$session" 2> /dev/null; then
 	session_id="$(tmux new-session -dP -s "$session" -F '#{session_id}' -c '#{pane_current_path}')"
 	tmux set-option -s -t "$session_id" key-table popup
 	tmux set-option -s -t "$session_id" status off
-	tmux set-option -s -t "$session_id" prefix None
+	tmux set-option -s -t "$session_id" prefix C-s
 	session="$session_id"
 fi
 

@@ -1,0 +1,6 @@
+{
+    "workspace.library": [
+        "/home/texugo/.local/share/rmpcd/lua",
+        "/home/texugo/.local/share/rmpcd/plugins"
+    ]
+}

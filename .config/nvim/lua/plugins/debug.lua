@@ -4,7 +4,8 @@ vim.pack.add({
 	"https://github.com/nvim-neotest/nvim-nio",
 })
 
-local dap, dapui = require("dap"), require("dapui")
+local dap = require("dap")
+local dapui = require("dapui")
 
 dapui.setup({
 	layouts = {

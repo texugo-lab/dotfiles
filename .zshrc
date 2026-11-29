@@ -9,13 +9,9 @@ zAddFile "$HOME/.zscripts/alias.zsh"
 zAddFile "$HOME/.zscripts/path.zsh"
 zAddFile "$HOME/.zscripts/functions.zsh"
 zAddFile "$HOME/.zscripts/plugins.zsh"
-zAddFile "$HOME/.zscripts/themes.zsh"
 zAddFile "$HOME/.zscripts/bindings.zsh"
-zAddFile "$HOME/.zscripts/dependencies.zsh"
 
 zPlugin loadAll
-
-zAddFile "$HOME/.zscripts/config.zsh"
 
 function y() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
@@ -27,10 +23,16 @@ function y() {
 }
 alias yazi="y"
 
+zAddFile ~/.fzf.zsh
+eval "$(tv init zsh)"
 eval "$(zoxide init zsh)"
-eval "$(tmuxifier init -)"
+
+eval "$(atuin init zsh)"
+
+zAddFile "$HOME/.zscripts/dependencies.zsh"
+zAddFile "$HOME/.zscripts/config.zsh"
+zAddFile "$HOME/.zscripts/themes.zsh"
+zAddFile "$HOME/.zscripts/config.zsh"
 
 zAddFile "$HOME/.zscripts/header.zsh"
 $HEADER_COMMAND
-
-source <(fzf --zsh)

@@ -1,25 +1,7 @@
-theme set Catppuccin-Macchiato -q
-#         Catppuccin-Mocha
-#         Catppuccin-Macchiato -> DEFAULT
-#         Catppuccin-Frappe
-#         Catppuccin-Latte
-#         Tokyonight-Day
-#         Tokyonight-Night
-#         Tokyonight-Storm
-#         Dracula
-#         Nord
-#  To add any more flavor based config, make sure to follow these steps:
-#     1-  add a '.zsh' file to the .zthemes/<FLAVOR> that you want, preferebly on all
-#     2-  add that file to load.zsh
-
 export EDITOR='nvim' # EDITOR
 export VISUAL='nvim' # VISUAL
 
-# TMUXIFIER
-export TMUXIFIER_LAYOUT_PATH="$HOME/.tmux-layouts"
-
-export FZF_DEFAULT_OPTS="--style=full:line --info=hidden --pointer=> --marker=× --input-border=line --preview-border=inline --border-label-pos=18 --input-label-pos=15 --list-label-pos=16 --header-label-pos=22 --preview-window=up"
-export FZF_COMPLETION_TRIGGER='~~'
+export prompt_on_bottom='false' # 'true' to enable
 
 #  HISTORY
 HISTSIZE=5000
@@ -37,14 +19,36 @@ setopt hist_find_no_dups
 # TAB COMPLETION
 zstyle ":completion:*" matcher-list "m:{a-z}={A-Za-z}"
 zstyle ":completion:*" list-colors "${(s.:.)LS_COLORS}"
-zstyle ":completion:*" menu no
-zstyle ":fzf-tab:complete:cd:*" fzf-preview "ls --color -1 -A $realpath"
-zstyle ":fzf-tab:complete:__zoxide_z:*" fzf-preview "ls --color -1 -A $realpath"
-zstyle ':fzf-tab:*' fzf-flags --color=fg:1,fg+:2 --bind=tab:accept
-zstyle ':fzf-tab:*' use-fzf-default-opts yes
-zstyle ':fzf-tab:*' switch-group '<' '>'
 
-chpwd() {
-   ls --group-directories-first --color -A -1
+if [ "$starship" != "on" ]; then
+	starship="on"
+	eval "$(starship init zsh)"
+fi
+
+TRANSIENT_PROMPT="${PROMPT// prompt / prompt --profile transient }"
+TRANSIENT_RPROMPT="${PROMPT// prompt / prompt --profile rtransient }"
+
+autoload -Uz add-zle-hook-widget
+add-zle-hook-widget zle-line-finish transient-prompt
+
+function transient-prompt() {
+    PROMPT="$TRANSIENT_PROMPT" RPROMPT="$TRANSIENT_RPROMPT" zle .reset-prompt
 }
-eval "$(starship init zsh)"
+
+if [ "$prompt_on_bottom" = "true" ]; then
+	precmd() {
+			printf "\e[H\e\e[${LINES}B"
+	}
+	printf "\e[H\e\e[${LINES}B"
+fi
+
+export KEYTIMEOUT=1
+export MODE_CURSOR_VIINS="$pinkx bar"
+export MODE_CURSOR_REPLACE="$MODE_CURSOR_VIINS $pinkx"
+export MODE_CURSOR_VICMD="$pinkx block"
+export MODE_CURSOR_SEARCH="$pinkx steady underline"
+export MODE_CURSOR_VISUAL="$MODE_CURSOR_VICMD $yellowx steady"
+export MODE_CURSOR_VLINE="$MODE_CURSOR_VISUAL $yellowx"
+
+export CC=clang
+export CXX=clang++
