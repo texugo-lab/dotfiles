@@ -3,9 +3,9 @@ audio_device_state:1:Pulse Output
 audio_device_state:1:ffmpeg pipe through udp (flac[flac]@44100:16:2)
 audio_device_state:1:my_fifo
 state: pause
-current: 0
-time: 35.037
-random: 0
+current: 12
+time: 79.705
+random: 1
 repeat: 1
 single: 0
 consume: 0
@@ -28,4 +28,5 @@ playlist_begin
 11:Hamilton/Washington on Your Side.mp3
 12:Hamilton/One Last Time.mp3
 13:Hamilton/Who Lives, Who Dies, Who Tells Your Story.mp3
+14:Spiderman/What's Up Danger.mp3
 playlist_end

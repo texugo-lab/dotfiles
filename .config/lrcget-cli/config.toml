@@ -1,0 +1,8 @@
+database_path = "/home/texugo/.local/share/lrcget-cli/lrcget.db"
+lrclib_instance = "https://lrclib.net"
+skip_tracks_with_synced_lyrics = true
+skip_tracks_with_plain_lyrics = false
+try_embed_lyrics = false
+show_line_count = true
+watch_debounce_seconds = 10
+watch_batch_size = 50

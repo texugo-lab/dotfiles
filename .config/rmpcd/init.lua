@@ -42,7 +42,12 @@ local config = {
 
 -- Install the auto lyrics download plugin
 -- Also see https://github.com/rmpc-org/rmpcd-lyrics
-rmpcd.install({ url = "https://github.com/rmpc-org/rmpcd-lyrics.git" })
+local lyrics = rmpcd.install({ url = "https://github.com/rmpc-org/rmpcd-lyrics.git" })
+lyrics:setup({
+	enabled = true,
+	lyrics_dir = os.getenv("HOME") .. "/Music",
+	debounce_delay = 1000,
+})
 
 -- Install the last played time tracking plugin
 -- Also see https://github.com/rmpc-org/rmpcd-lastplayed

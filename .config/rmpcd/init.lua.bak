@@ -1,8 +1,0 @@
----@type Config
-local config = {
-	address = "localhost:6600",
-}
-
-rmpcd.install({ url = "https://github.com/rmpc-org/rmpcd-lyrics.git" })
-
-return config

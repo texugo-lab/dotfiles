@@ -18,8 +18,7 @@
     },
     "mini.nvim": {
       "rev": "1345d191bb3da9c7b0e977f4387c5761f9bff68d",
-      "src": "https://github.com/nvim-mini/mini.nvim",
-      "version": "'stable'"
+      "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mini.statuscolumn": {
       "rev": "97aef24ea8ac3af0fbd1f12898b0a6c788403f5b",

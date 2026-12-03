@@ -1,6 +1,5 @@
 vim.pack.add({
 	"https://github.com/folke/which-key.nvim",
-	"https://github.com/sphamba/smear-cursor.nvim",
 	"https://github.com/folke/snacks.nvim",
 })
 
@@ -63,18 +62,6 @@ wk.setup({
 		},
 	},
 })
-
-require("smear_cursor").setup(
-	{
-		cursor_color = "#c6a0f6",
-		time_interval = 17,
-		legacy_computing_symbols_support = false,
-
-		stiffness = 0.7,
-		trailing_stiffness = 0.4,
-		damping = 0.8,
-	}
-)
 
 local header = [[
 ┌───────────────────────────┐
@@ -182,12 +169,12 @@ require('snacks').setup({
 			hl = "SnacksIndent",
 		},
 		animate = {
-			enabled = true,
+			enabled = false,
 			style = "out",
 			easing = "inOutQuad",
 			duration = {
-				step = 20,
-				total = 1000,
+				step = 0,
+				total = 0,
 			},
 		},
 		scope = {
@@ -215,24 +202,4 @@ require('snacks').setup({
 			return vim.g.snacks_indent ~= false and vim.b[buf].snacks_indent ~= false and vim.bo[buf].buftype == ""
 		end,
 	},
-	scroll = {
-		animate = {
-			duration = { step = 10, total = 250 },
-			easing = "inOutQuad",
-		},
-		animate_repeat = {
-			delay = 100, -- delay in ms before using the repeat animation
-			duration = { step = 5, total = 50 },
-			easing = "inOutQuad",
-		},
-		filter = function(buf)
-			return vim.g.snacks_scroll ~= false and vim.b[buf].snacks_scroll ~= false and
-				vim.bo[buf].buftype ~= "terminal"
-		end,
-	},
-	animate = {
-		duration = 250, -- ms per step
-		easing = "inOutQuad",
-		fps = 120, -- frames per second. Global setting for all animations
-	}
 })

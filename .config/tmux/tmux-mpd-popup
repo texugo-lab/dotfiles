@@ -1,18 +1,14 @@
 #!/bin/bash
 
 clear
-session="_mpd_"
+session="mpd"
 
 echo "Loading!"
 
 if ! tmux has -t "$session" 2> /dev/null; then
 	session_id="$(tmux new-session -dP -s "$session" -F '#{session_id}' -c '#{pane_current_path}')"
-	tmux set-option -s -t "$session_id" prefix C-s
 	session="$session_id"
-	sleep 2
-	~/.config/tmux/tmux-mpd-setup
 fi
 
-tmux send-keys -t "$session" '/mnt/c/pulse/bin/pulseaudio.exe' C-m > /dev/null
-tmux send-keys -t "$session" C-s n >/dev/null
-zsh -c 'rmpc'
+tmux send-keys -t $session '/mnt/c/pulse/bin/pulseaudio.exe' C-m >/dev/null
+tmux neww -t $session

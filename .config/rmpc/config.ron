@@ -2,9 +2,9 @@
 #![enable(unwrap_newtypes)]
 #![enable(unwrap_variant_newtypes)]
 (
+	address: "localhost:6600",
     theme: Some("~/.config/rmpc/catppuccin-macchiato.ron"),
     cache_dir: Some("~/.cache/rmpc"),
-    on_song_change: ["~/.config/rmpc/notification.sh"],
     lyrics_dir: Some("~/Music"),
     enable_lyrics_hot_reload: true,
     password: None,
@@ -18,8 +18,8 @@
     browser_column_widths: [20, 38, 42],
     album_art: (
         method: Block,
-        max_size_px: (width: 900, height: 900),
-        disabled_protocols: ["http://", "https://"],
+        max_size_px: (width: 0, height: 0),
+        disabled_protocols: [],
         vertical_align: Top,
         horizontal_align: Center,
     ),
