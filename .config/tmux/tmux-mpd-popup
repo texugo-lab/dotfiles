@@ -7,8 +7,14 @@ echo "Loading!"
 
 if ! tmux has -t "$session" 2> /dev/null; then
 	session_id="$(tmux new-session -dP -s "$session" -F '#{session_id}' -c '#{pane_current_path}')"
+	tmux set-option -s -t "$session_id" key-table mpd
+	tmux set-option -s -t "$session_id" status off
 	session="$session_id"
+	sleep 2
+	tmux send-keys -t $session '/mnt/c/pulse/bin/pulseaudio.exe' C-m >/dev/null
+	tmux neww -t $session
+	sleep 1
+	tmux send-keys -t $session 'rmpc' C-m >/dev/null
 fi
 
-tmux send-keys -t $session '/mnt/c/pulse/bin/pulseaudio.exe' C-m >/dev/null
-tmux neww -t $session
+tmux a -t $session

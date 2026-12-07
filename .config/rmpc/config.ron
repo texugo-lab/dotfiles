@@ -400,8 +400,9 @@
                         )),
                         vertical_align: top,
                     ),
+					(size: "1", pane: Pane(Lyrics), vertical_align: Top),
 
-                    (size: "80%", pane: Pane(Cava), vertical_align: top),
+                    (size: "79%", pane: Pane(Cava), vertical_align: Bottom),
                 ],
             ),
         ),

@@ -1,10 +1,10 @@
-sw_volume: 100
+sw_volume: 85
 audio_device_state:1:Pulse Output
 audio_device_state:1:ffmpeg pipe through udp (flac[flac]@44100:16:2)
 audio_device_state:1:my_fifo
-state: pause
-current: 12
-time: 79.705
+state: play
+current: 13
+time: 91.33800000000001
 random: 1
 repeat: 1
 single: 0
@@ -29,4 +29,5 @@ playlist_begin
 12:Hamilton/One Last Time.mp3
 13:Hamilton/Who Lives, Who Dies, Who Tells Your Story.mp3
 14:Spiderman/What's Up Danger.mp3
+15:Spiderman/What's Up Danger.mp3
 playlist_end
