@@ -14,8 +14,18 @@ wk.add({
 
 	{ "<Leader>z",  function() Snacks.zen.zoom() end,                 desc = "Zen mode",                                mode = "n" },
 
-	{ "<C-h>",      "<CMD>TmuxNavigateLeft<CR>" },
-	{ "<C-j>",      "<CMD>TmuxNavigateDown<CR>" },
-	{ "<C-k>",      "<CMD>TmuxNavigateUp<CR>" },
-	{ "<C-l>",      "<CMD>TmuxNavigateRight<CR>" },
+	{ "<C-h>",      "<CMD>TmuxNavigateLeft<CR>",                      desc = "Navigate Left",                           mode = "n" },
+	{ "<C-j>",      "<CMD>TmuxNavigateDown<CR>",                      desc = "Navigate Down",                           mode = "n" },
+	{ "<C-k>",      "<CMD>TmuxNavigateUp<CR>",                        desc = "Navigate Up",                             mode = "n" },
+	{ "<C-l>",      "<CMD>TmuxNavigateRight<CR>",                     desc = "Navigate Right",                          mode = "n" },
+
+	{
+		"grd",
+		function()
+			vim.cmd("vsplit")
+			vim.lsp.buf.declaration()
+		end,
+		desc = "go to declaration",
+		mode = "n"
+	},
 })

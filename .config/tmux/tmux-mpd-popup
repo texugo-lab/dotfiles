@@ -11,10 +11,10 @@ if ! tmux has -t "$session" 2> /dev/null; then
 	tmux set-option -s -t "$session_id" status off
 	session="$session_id"
 	sleep 2
-	tmux send-keys -t $session '/mnt/c/pulse/bin/pulseaudio.exe' C-m >/dev/null
+	tmux send-keys -t $session 'mpd; /mnt/c/pulse/bin/pulseaudio.exe' C-m >/dev/null
 	tmux neww -t $session
 	sleep 1
-	tmux send-keys -t $session 'rmpc' C-m >/dev/null
+	tmux send-keys -t $session 'lrcget scan; lrcget download --missing-lyrics; rmpc' C-m >/dev/null
 fi
 
 tmux a -t $session

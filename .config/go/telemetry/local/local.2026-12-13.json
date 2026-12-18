@@ -1,0 +1,116 @@
+{
+ "Week": "2026-12-13",
+ "LastWeek": "",
+ "X": 0.7432119124824148,
+ "Programs": [
+  {
+   "Program": "cmd/asm",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "asm/flag:D": 120,
+    "asm/flag:I": 120,
+    "asm/flag:gensymabis": 38,
+    "asm/flag:o": 120,
+    "asm/flag:p": 120,
+    "asm/flag:trimpath": 120,
+    "asm/invocations": 120
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/cgo",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "cgo/flag:dynimport": 4,
+    "cgo/flag:dynlinker": 2,
+    "cgo/flag:dynout": 4,
+    "cgo/flag:dynpackage": 4,
+    "cgo/flag:import_runtime_cgo": 2,
+    "cgo/flag:import_syscall": 2,
+    "cgo/flag:importpath": 4,
+    "cgo/flag:ldflags": 4,
+    "cgo/flag:objdir": 4,
+    "cgo/invocations": 8
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/compile",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "compile/flag:asmhdr": 38,
+    "compile/flag:buildid": 208,
+    "compile/flag:c": 208,
+    "compile/flag:complete": 158,
+    "compile/flag:embedcfg": 2,
+    "compile/flag:goversion": 208,
+    "compile/flag:importcfg": 208,
+    "compile/flag:lang": 208,
+    "compile/flag:nolocalimports": 208,
+    "compile/flag:o": 208,
+    "compile/flag:p": 208,
+    "compile/flag:pack": 208,
+    "compile/flag:std": 180,
+    "compile/flag:symabis": 38,
+    "compile/flag:trimpath": 208,
+    "compile/invocations": 210
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/go",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "go/build/flag:a": 2,
+    "go/build/flag:ldflags": 2,
+    "go/build/flag:o": 2,
+    "go/build/flag:tags": 2,
+    "go/build/flag:trimpath": 2,
+    "go/cgo:enabled": 22,
+    "go/goroot:other": 22,
+    "go/invocations": 22,
+    "go/mode:module": 22,
+    "go/platform/host/linux/major-version:6": 22,
+    "go/platform/host/linux/version:6-18": 22,
+    "go/platform/target/goamd64:v1": 22,
+    "go/platform/target/goarch:amd64": 22,
+    "go/platform/target/goos:linux": 22,
+    "go/subcommand:build": 2,
+    "go/subcommand:env": 20
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/link",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "link/flag:X": 2,
+    "link/flag:buildid": 2,
+    "link/flag:buildmode": 2,
+    "link/flag:extld": 2,
+    "link/flag:importcfg": 2,
+    "link/flag:o": 2,
+    "link/flag:s": 2,
+    "link/flag:w": 2,
+    "link/invocations": 4
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}

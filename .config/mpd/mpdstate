@@ -3,9 +3,9 @@ audio_device_state:1:Pulse Output
 audio_device_state:1:ffmpeg pipe through udp (flac[flac]@44100:16:2)
 audio_device_state:1:my_fifo
 state: play
-current: 13
-time: 91.33800000000001
-random: 1
+current: 5
+time: 1.252
+random: 0
 repeat: 1
 single: 0
 consume: 0
@@ -21,13 +21,16 @@ playlist_begin
 4:Hamilton/The Story of Tonight (Reprise).mp3
 5:Hamilton/Stay Alive.mp3
 6:Hamilton/Ten Duel Commandments.mp3
-7:Hamilton/Guns and Ships.mp3
-8:Hamilton/Yorktown (The World Turned Upside Down).mp3
-9:Hamilton/What'd I Miss.mp3
-10:Hamilton/Cabinet Battle #1.mp3
-11:Hamilton/Washington on Your Side.mp3
-12:Hamilton/One Last Time.mp3
-13:Hamilton/Who Lives, Who Dies, Who Tells Your Story.mp3
-14:Spiderman/What's Up Danger.mp3
-15:Spiderman/What's Up Danger.mp3
+7:Hamilton/That Would Be Enough.mp3
+8:Hamilton/Guns and Ships.mp3
+9:Hamilton/Yorktown (The World Turned Upside Down).mp3
+10:Hamilton/Non-Stop.mp3
+11:Hamilton/What'd I Miss.mp3
+12:Hamilton/Cabinet Battle #1.mp3
+13:Hamilton/Washington on Your Side.mp3
+14:Hamilton/One Last Time.mp3
+15:Hamilton/Who Lives, Who Dies, Who Tells Your Story.mp3
+16:Spiderman/What's Up Danger.mp3
+17:gorilaz/Orange County.mp3
+18:gorilaz/The God of Lying (feat. IDLES).mp3
 playlist_end

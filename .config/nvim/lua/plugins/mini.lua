@@ -32,13 +32,6 @@ require("mini.completion").setup({
 		scroll_up = '<C-b>',
 	},
 })
-require("mini.cmdline").setup({
-	autocorrect = {
-		enable = false,
-
-		func = nil,
-	},
-})
 require("mini.colors").setup()
 require("mini.bracketed").setup()
 require("mini.surround").setup()

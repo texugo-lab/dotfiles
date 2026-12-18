@@ -1,0 +1,6 @@
+[keybinds]
+
+toggle_help = ""
+toggle_full_help = "alt+."
+
+quit = "q"

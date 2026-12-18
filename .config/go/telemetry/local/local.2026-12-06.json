@@ -1,0 +1,93 @@
+{
+ "Week": "2026-12-06",
+ "LastWeek": "",
+ "X": 0.7783381502406632,
+ "Programs": [
+  {
+   "Program": "cmd/asm",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {},
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/cgo",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {},
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/compile",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "compile/flag:buildid": 15,
+    "compile/flag:c": 15,
+    "compile/flag:complete": 15,
+    "compile/flag:goversion": 15,
+    "compile/flag:importcfg": 15,
+    "compile/flag:lang": 15,
+    "compile/flag:nolocalimports": 15,
+    "compile/flag:o": 15,
+    "compile/flag:p": 15,
+    "compile/flag:pack": 15,
+    "compile/flag:std": 2,
+    "compile/flag:trimpath": 15,
+    "compile/invocations": 17
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/go",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "go/build/flag:o": 1,
+    "go/buildcache/hit": 256,
+    "go/buildcache/miss": 16,
+    "go/buildcache/stdlib-recompiled": 1,
+    "go/cgo:enabled": 5,
+    "go/get/flag:u": 1,
+    "go/goroot:other": 5,
+    "go/invocations": 5,
+    "go/mode:module": 5,
+    "go/platform/host/linux/major-version:6": 5,
+    "go/platform/host/linux/version:6-18": 5,
+    "go/platform/target/goamd64:v1": 5,
+    "go/platform/target/goarch:amd64": 5,
+    "go/platform/target/goos:linux": 5,
+    "go/subcommand:build": 1,
+    "go/subcommand:get": 1,
+    "go/subcommand:install": 3
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/link",
+   "Version": "go1.26.8",
+   "GoVersion": "go1.26.8",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "link/flag:X": 1,
+    "link/flag:buildid": 1,
+    "link/flag:buildmode": 1,
+    "link/flag:extld": 1,
+    "link/flag:importcfg": 1,
+    "link/flag:o": 1,
+    "link/invocations": 2
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}
